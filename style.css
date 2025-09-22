@@ -1,0 +1,44 @@
+.main{
+    height: 570px;
+    width: 290px;
+    background-color: black;
+    border: 10px solid;
+}
+p{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: white;
+    border-radius: 100px;
+    border: 0px solid;
+    background-color: gray;
+    height: 60px;
+    width: 60px;
+
+}
+h1{
+    margin-left: 175px;
+    color: white;
+    font-size: 3em;
+}
+.num{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr);
+}
+.long{
+ grid-column: span 2;
+  border-radius: 30px; 
+  width: 130px;
+  background-color: rgb(44, 41, 41);
+}
+.grey{
+    color: white;
+    background-color: gray;
+}
+.orange{
+    background-color: orange;
+}
+.black{
+    background-color: rgb(44, 41, 41);
+}
